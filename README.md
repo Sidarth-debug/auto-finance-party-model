@@ -85,7 +85,7 @@ Done.
 
 ---
 
-## Verify (optional)
+## Verify
 
 Connect to the database and check the data directly:
 
